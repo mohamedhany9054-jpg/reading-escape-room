@@ -203,14 +203,17 @@ footer {
     box-sizing: border-box;
 }
 .creator {
-    font-size: 14px;
-    color: #b8b8c8;
+    display: inline-block;
+    font-size: 18px;
+    color: #000000;
+    background-color: #ffffff;
+    padding: 8px 18px;
+    border-radius: 8px;
     letter-spacing: 1px;
     margin-top: -5px;
     margin-bottom: 25px;
-    font-weight: 500;
+    font-weight: bold;
 }
-
 .student-info input:focus {
     outline: 2px solid #8b5cf6;
     border-color: #8b5cf6;
